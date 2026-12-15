@@ -75,3 +75,4 @@ Each exported frame carries its kernel name and sampling settings in the EXR met
 OctaneRender and Otoy are trademarks of Otoy, Inc. This page documents the Windows build of OctaneRender Prime distributed for Windows 10 and Windows 11. NVIDIA, Cinema 4D, Blender, Maya, 3ds Max, and Unreal Engine are trademarks of their respective owners.
 
 <!-- m:e66c4d02ca -->
+
